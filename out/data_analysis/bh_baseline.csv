@@ -1,0 +1,7 @@
+split,bh_survives,trades,hit_rate,total_net_usd,avg_net_usd
+train,True,17.0,0.1176,-7.74,-0.455
+train,False,2763.0,0.1495,-1484.82,-0.5374
+validation,True,0.0,,0.0,
+validation,False,372.0,0.1478,10.05,0.027
+all,True,17.0,0.1176,-7.74,-0.455
+all,False,3135.0,0.1493,-1474.77,-0.4704

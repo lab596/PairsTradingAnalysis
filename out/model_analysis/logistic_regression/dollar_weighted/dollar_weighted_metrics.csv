@@ -1,0 +1,2 @@
+model,val_trades,base_rate,roc_auc,pr_auc,log_loss,pnl_top20_total,hit_top20,pnl_take_all_total,n_coef_zero
+dollar_weighted,372,0.1478,0.5483,0.1862,0.6662,169.94,0.2162,10.05,0

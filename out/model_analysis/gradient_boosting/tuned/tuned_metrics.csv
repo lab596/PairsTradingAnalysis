@@ -1,0 +1,2 @@
+model,val_trades,base_rate,roc_auc,pr_auc,log_loss,pnl_top20_total,hit_top20,pnl_take_all_total,n_trees
+tuned,372,0.1478,0.5535,0.1852,0.6377,-34.86,0.1486,10.05,37

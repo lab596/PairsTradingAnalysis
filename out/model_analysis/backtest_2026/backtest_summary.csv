@@ -1,0 +1,3 @@
+strategy,trades,hit_rate,total_pnl,avg_pnl
+naive (all triggers),191,0.0838,-272.52,-1.4268
+ML-filtered (top 30%),57,0.1228,-179.13,-3.1426

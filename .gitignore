@@ -1,0 +1,13 @@
+# exploratory/original code + sealed data, kept local (not part of the deliverable repo)
+ai_initialExploration/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db

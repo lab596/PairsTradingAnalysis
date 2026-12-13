@@ -1,0 +1,3 @@
+model,roc_auc,pr_auc,log_loss,pnl_top20,hit_top20
+logistic (combo_best),0.5565,0.1904,0.6682,170.11,0.1892
+gradient boosting (tuned),0.5535,0.1852,0.6377,-34.86,0.1486

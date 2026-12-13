@@ -1,0 +1,5 @@
+model,val_trades,base_rate,roc_auc,pr_auc,log_loss,pnl_top20_total,hit_top20,pnl_take_all_total,n_trees
+baseline,372,0.1478,0.5478,0.1636,0.6614,94.46,0.1622,10.05,76
+dollar_weighted,372,0.1478,0.5386,0.1646,1.0327,128.58,0.1892,10.05,25
+tuned,372,0.1478,0.5535,0.1852,0.6377,-34.86,0.1486,10.05,37
+best_combo,372,0.1478,0.5045,0.1555,0.9666,21.81,0.1622,10.05,25

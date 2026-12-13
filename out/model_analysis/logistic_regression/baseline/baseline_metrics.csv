@@ -1,0 +1,2 @@
+model,val_trades,base_rate,roc_auc,pr_auc,log_loss,pnl_top20_total,hit_top20,pnl_take_all_total,n_coef_zero
+baseline,372,0.1478,0.5603,0.1814,0.6838,113.89,0.2162,10.05,0

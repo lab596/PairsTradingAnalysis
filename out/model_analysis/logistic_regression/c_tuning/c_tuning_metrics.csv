@@ -1,0 +1,2 @@
+model,val_trades,base_rate,roc_auc,pr_auc,log_loss,pnl_top20_total,hit_top20,pnl_take_all_total,n_coef_zero
+c_tuning,372,0.1478,0.562,0.1848,0.6835,97.24,0.2162,10.05,0

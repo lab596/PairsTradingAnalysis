@@ -1,0 +1,9 @@
+feature,TP_median,FP_median
+abs_z,2.154,2.157
+z_vol_20d,0.633,0.792
+hedge,1.073,1.053
+spread_sd_pct,2.37,2.64
+halflife_d,6.6,6.1
+eg_p_maxlag1,0.036,0.024
+vix_prev1d,16.6,18.57
+z_vel_5d,0.169,-0.375

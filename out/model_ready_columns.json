@@ -1,0 +1,44 @@
+{
+  "core_features_slide": [
+    "entry_z",
+    "abs_z",
+    "side",
+    "z_vel_1d",
+    "z_vel_5d",
+    "spread_rsi_14",
+    "vix_prev1d",
+    "sector_etf_mom_20d_prev1d",
+    "halflife_d",
+    "eg_p_maxlag1",
+    "z_vol_20d",
+    "spread_sd_pct"
+  ],
+  "extra_candidate_features": [
+    "eg_p_aic",
+    "hedge",
+    "formation_corr"
+  ],
+  "identifiers_metadata": [
+    "cycle",
+    "pair",
+    "y",
+    "x",
+    "gics_sector",
+    "sub_industry",
+    "entry",
+    "exit"
+  ],
+  "audit_outcome_never_train": [
+    "exit_z",
+    "days_held",
+    "gross_gain_usd",
+    "cost_usd",
+    "net_pnl_usd",
+    "outcome",
+    "deadline_d",
+    "split"
+  ],
+  "target": [
+    "label"
+  ]
+}

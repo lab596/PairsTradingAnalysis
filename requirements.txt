@@ -1,0 +1,6 @@
+pandas==2.3.3
+numpy==2.2.6
+statsmodels==0.15.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+# Python 3.10.12 (what the original run used; yfinance only needed for the optional download snippets)
