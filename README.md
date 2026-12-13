@@ -4,6 +4,8 @@ Machine-learning filter for statistical pairs trading on the S&P 500. We predict
 cointegration-triggered trade will be profitable after costs, and study how loss functions and
 optimization choices shape model behaviour.
 
+**Repository:** https://github.com/lab596/PairsTradingAnalysis
+
 ## Replication Instructions
 
 All commands are run from the **project root**. Scripts read inputs from `inputs/` and write
@@ -12,9 +14,9 @@ package versions are pinned in `requirements.txt`.
 
 ### 1. Setup
 ```
-git clone <repo-url>
-cd PairsTrading
-pip install -r requirements.txt
+git clone https://github.com/lab596/PairsTradingAnalysis.git
+cd PairsTradingAnalysis
+pip install -r requirements.txt          # Python 3.10
 ```
 
 ### 2. Input data (frozen — no download required)
