@@ -1,33 +1,10 @@
 """
-=============================================================================
 SEALED 2026 BACKTEST - the single, final, one-shot out-of-sample test.
-=============================================================================
-This is the ONLY script that reads the sealed 2026 price file. It was never touched
-during model development. We run it once and report whatever it gives - no re-tuning.
-
-Question: does the ML filter (GBT) beat NAIVE pairs trading (take every statistically
-triggered trade) on data neither the model nor the researcher optimized against?
-
-Design (all frozen before reading 2026):
-  * Model          : GBT tuned (lr=0.1, depth=4, min_samples_leaf=20, class-weighted),
-                     trained on ALL dev data (2017-2025 trades).
-  * Features       : 13 pair-intrinsic features. VIX and sector-ETF momentum are EXCLUDED
-                     because frozen 2026 market-context data does not exist; both had
-                     near-zero importance in validation, so the impact is minimal.
-  * Selection rule : take the top 30% most-confident 2026 trades (K frozen from the dev
-                     economic analysis, NOT chosen on 2026).
-  * Pairs for 2026 : selected on 2025 formation data using the identical filters as the
-                     dev pipeline (same GICS sub-industry, corr>=0.7, EG p<0.05 both ways,
-                     hedge>0, half-life 3-60d, spread sd>=0.6%).
-  * 2026 is partial (Jan 2 - Nov 11, the freeze date), reported as year-to-date.
 
 Output: out/model_analysis/backtest_2026/
   backtest_timeline.png        every 2026 trigger, coloured taken (ML) vs filtered
   backtest_pnl_curve.png       cumulative P/L: naive vs ML-filtered
   backtest_summary.csv         trades / hit rate / P/L for naive vs ML
-
-Run from the project root:  python src/backtest_2026.py
-=============================================================================
 """
 import os
 import numpy as np
@@ -53,7 +30,7 @@ FEATURES_13 = ['entry_z', 'abs_z', 'side', 'z_vel_1d', 'z_vel_5d', 'spread_rsi_1
 
 # ---- prices: dev (to 2025) + the SEALED 2026 file, concatenated ----
 px_dev = pd.read_csv('inputs/sp500_px_dev_to_2025.csv', index_col=0, parse_dates=True)
-px_2026 = pd.read_csv('ai_initialExploration/sp500_px_2026_SEALED.csv', index_col=0, parse_dates=True)
+px_2026 = pd.read_csv('inputs/sp500_px_2026_SEALED.csv', index_col=0, parse_dates=True)
 common = [c for c in px_dev.columns if c in px_2026.columns]
 px = pd.concat([px_dev[common], px_2026[common]])
 px = px[~px.index.duplicated(keep='first')].sort_index()
